@@ -4,7 +4,7 @@
   <link rel="icon" type="image/png" href="images/favicon.png">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Laureen Wilhelm — Photographer · Content Creator · Visual Identity Shaper</title>
+  <title>Laureen Wilhelm — Photographer · Visual Identity Shaper</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
@@ -155,7 +155,7 @@
       margin-bottom: 24px; display: flex; align-items: center; gap: 14px;
       opacity: 0; animation: fadeUp .9s ease .3s forwards;
     }
-    .hero-tag::before { content: ''; width: 24px; height: 1px; background: var(--ora-bright); display: block; }
+    .hero-tag::before { display: none; }
     .hero-title {
       font-family: var(--display);
       font-size: clamp(72px, 12vw, 160px);
@@ -338,6 +338,7 @@
     .collab-intro { font-size:14px; color:var(--ash); max-width:440px; margin-top:20px; line-height:1.8; }
     .collab-header { margin-bottom:64px; }
     .collab-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--mid); border:1px solid var(--mid); margin-bottom:64px; }
+    .collab-grid::after { content:""; background:var(--off-black); grid-column: span 2; }
     .collab-item { background:var(--off-black); padding:36px 28px; display:flex; flex-direction:column; gap:16px; transition:background .3s ease; position:relative; overflow:hidden; }
     .collab-item::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; background:var(--ora-bright); transform:scaleX(0); transition:transform .35s ease; }
     .collab-item:hover { background:rgba(8,8,20,.9); }
@@ -504,11 +505,11 @@
     <div class="hero-orb"></div>
     <div class="hero-orb-2"></div>
     <div class="hero-content">
-      <div class="hero-tag">Photographer · Content Creator · Visual Identity</div>
+      <div class="hero-tag">Photographer · Visual Identity Shaper</div>
       <h1 class="hero-title">
         Laureen<br><em>Wilhelm</em>
       </h1>
-      <p class="hero-subtitle">Women's sports</p>
+      <p class="hero-subtitle">France</p>
       <p class="hero-desc">I document athletes. I shape how they're seen.</p>
       <div class="hero-cta">
         <a href="#about" class="btn-primary">Discover <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
@@ -521,14 +522,14 @@
         <span>Photographer</span><span class="dot">·</span>
         <span>Content Creator</span><span class="dot">·</span>
         <span>ORA Agency Co-Founder</span><span class="dot">·</span>
-        <span>Iconographe LFP</span><span class="dot">·</span>
+        <span>Photo Editor</span><span class="dot">·</span>
         <span>Visual Identity</span><span class="dot">·</span>
         <span>UWCL Coverage</span><span class="dot">·</span>
         <span>Based in France</span><span class="dot">·</span>
         <span>Photographer</span><span class="dot">·</span>
         <span>Content Creator</span><span class="dot">·</span>
         <span>ORA Agency Co-Founder</span><span class="dot">·</span>
-        <span>Iconographe LFP</span><span class="dot">·</span>
+        <span>Photo Editor</span><span class="dot">·</span>
         <span>Visual Identity</span><span class="dot">·</span>
         <span>UWCL Coverage</span><span class="dot">·</span>
         <span>Based in France</span><span class="dot">·</span>
@@ -550,10 +551,6 @@
       <h2 class="reveal reveal-delay-1">Capturing the <em>unseen</em><br>side of women's sport.</h2>
       <p class="reveal reveal-delay-2">I'm Laureen, a French photographer and visual identity specialist. I document women's sport — from pitch-side action to portrait series — and help clubs and athletes build a coherent, compelling visual presence.</p>
       <p class="reveal reveal-delay-3">Beyond the pitch, I craft the visual narrative of clubs and athletes through photography, curation, and image direction. I'm also a photo editor — selecting, editing and delivering imagery ready for publication for media rights holders. I also co-founded ORA, an agency dedicated to the image of women's sport in Europe.</p>
-      <div class="about-stats reveal reveal-delay-4">
-        <div><span class="stat-num">ORA</span><span class="stat-label">Agence</span></div>
-        <div><span class="stat-num">EU</span><span class="stat-label">Coverage</span></div>
-        <div><span class="stat-num">WOMEN</span><span class="stat-label">Sport</span></div>
       </div>
     </div>
   </section>
